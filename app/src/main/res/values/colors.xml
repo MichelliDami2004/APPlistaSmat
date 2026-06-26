@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="brand_orange">#FFEA580C</color>
+    <color name="brand_orange_dark">#FFC2410C</color>
+    <color name="brand_orange_light">#FFFB923C</color>
+
+    <color name="brand_teal">#FF0D9488</color>
+    <color name="brand_teal_dark">#FF0F766E</color>
+
+    <color name="brand_yellow">#FFEAB308</color>
+
+    <color name="neutral_background">#FFFAFAF9</color>
+    <color name="neutral_surface">#FFFFFFFF</color>
+    <color name="neutral_text">#FF1C1917</color>
+    <color name="neutral_text_secondary">#FF78716C</color>
+    <color name="neutral_outline">#FFE7E5E4</color>
+
+    <color name="semantic_success">#FF16A34A</color>
+    <color name="semantic_error">#FFDC2626</color>
+    <color name="semantic_warning">#FFEAB308</color>
+
+    <color name="background_cream">#FFFDF6ED</color>
+
+    <color name="surface_peach">#FFFAE8D4</color>
+
+    <color name="home_gradient_start">#FFF9E0BE</color>
+
+    <color name="surface_green_light">#FFEAF6EC</color>
+
+    <color name="surface_gold_light">#FFFBF1D6</color>
+
+    <color name="market_green">#FF16A34A</color>
+    <color name="market_red">#FFDC2626</color>
+    <color name="market_blue">#FF2563EB</color>
+    <color name="market_orange">#FFEA580C</color>
+
+    <color name="splash_gradient_start">#FFF9B070</color>
+    <color name="splash_gradient_end">#FFEE8A3C</color>
+    <color name="splash_tagline_text">#FF7C2D12</color>
+    <color name="splash_dot_inactive">#99FFFFFF</color>
+
+    <color name="dash_purple">#FF7C3AED</color>
+    <color name="dash_blue_bg">#FFE8F0FE</color>
+    <color name="dash_purple_bg">#FFF3ECFE</color>
+
+    <color name="medal_gold">#FFE0A100</color>
+    <color name="medal_silver">#FF94A3B8</color>
+    <color name="medal_bronze">#FFB87333</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

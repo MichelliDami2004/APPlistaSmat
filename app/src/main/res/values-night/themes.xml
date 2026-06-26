@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ListaSmart" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/brand_orange_light</item>
+        <item name="colorPrimaryVariant">@color/brand_orange</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/brand_teal</item>
+        <item name="colorSecondaryVariant">@color/brand_teal_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorError">@color/semantic_error</item>
+
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <item name="materialButtonStyle">@style/Widget.ListaSmart.Button</item>
+        <item name="textInputStyle">@style/Widget.ListaSmart.TextInputLayout</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.ListaSmart.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.ListaSmart.Medium</item>
+    </style>
+
+    <style name="Theme.ListaSmart.Auth" parent="Theme.ListaSmart">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
